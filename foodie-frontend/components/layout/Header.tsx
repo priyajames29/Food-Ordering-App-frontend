@@ -9,7 +9,7 @@ export default function Header() {
           Foodie{" "}
         </Link>
 
-        <div>
+        <div className="flex items-center gap-8 text-sm font-medium text-gray-700">
           <Link href="/" className="hover:text-orange-600">
             Home
           </Link>
